@@ -28,9 +28,9 @@
     * Time Until Stacking: A correction value (for time-to statistic) representing the time from the start of activation to the stackpoint. 
     * Duration Photoswitch: A correction value (for time-to statistic) representing the time where a pharmacon stays in the active form.    
 * Norming
-    *Norm data between: Determines between which values the kinetics are normalized
+    * Norm data between: Determines between which values the kinetics are normalized
 ## Other
 ![2024-06-03 11_43_36-Chanalyze - Ion Channel Kinetic Analyzer](https://github.com/christianhermann/chAnalyze/assets/89738195/2701e57d-1d64-40af-a595-d27c6995e8be)
 
-* Kinetic has:
-* Kinetic is:
+* Kinetic has: Select if the calculation takes into account that the kinetic has no in/deactivation
+* Kinetic is: Select if the calculation takes into account that there is a very sharp and steep peak which normalliy would not get recognized due to the smoothing 
