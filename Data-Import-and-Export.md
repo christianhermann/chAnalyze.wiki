@@ -17,3 +17,7 @@
 
 * Change Workspace: The workspace determines the directory where save, import and export directory selection windows start.
 
+## Edit Data
+![2024-06-03 11_42_26-Chanalyze - Ion Channel Kinetic Analyzer](https://github.com/christianhermann/chAnalyze/assets/89738195/42c0b42b-fa9a-42a8-ad40-3905e4d4e36b)
+
+* Small unwanted peaks or trailing/following data can be curated here. Press save to save the changes.
