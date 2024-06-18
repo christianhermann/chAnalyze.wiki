@@ -24,5 +24,5 @@ This view can be used to visualize and analyse the channel kinetics.
 This view displays the time to reach different preselected activation and deactivation treshholds as boxplots.
 ![2024-06-18 15_57_45-Chanalyze - Ion Channel Kinetic Analyzer](https://github.com/christianhermann/chAnalyze/assets/89738195/7ab4970b-de18-4d7f-bbee-f4e3012cb2a9)
 * The menu button opens a menu where the displayed times can be selected.    
-* The settings button opens a menu where the axes limits and tickmarks can be changed. Font- and linesize can also be adjusted.
+* The settings button opens a menu where the axes limits and tickmarks can be changed. Font- and linesize can also be adjusted.     
 ![2024-06-18 15_57_58-Chanalyze - Ion Channel Kinetic Analyzer](https://github.com/christianhermann/chAnalyze/assets/89738195/c012b2ed-25b9-4ca1-9535-a1c2aa4d2388)
