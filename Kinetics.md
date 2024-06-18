@@ -4,6 +4,7 @@
 * Calculate all: Normalize and stack all datasets.
 
 ## View Kinetics
+This view can be used to visualize and analyse the channel kinetics.
 ![2024-06-03 11_44_59-Chanalyze - Ion Channel Kinetic Analyzer](https://github.com/christianhermann/chAnalyze/assets/89738195/b0693c30-6c82-4398-8eba-884241204001)
 * Through the menu button on the top left the selection menu can be accessed. Through this menu the user can change the series to be displayed aswell as the individual measurements and the display style.      
 ![2024-06-03 11_45_12-Chanalyze - Ion Channel Kinetic Analyzer](https://github.com/christianhermann/chAnalyze/assets/89738195/f93a403c-8d81-43d3-9fed-da26d9f39640)
@@ -20,6 +21,8 @@
 * The settings button opens a menu where the axes limits and tickmarks can be changed. Font- and linesize can also be adjusted. If selected the medians can be normalized again between the selected values.     
 ![2024-06-03 11_49_13-Chanalyze - Ion Channel Kinetic Analyzer](https://github.com/christianhermann/chAnalyze/assets/89738195/378c798c-2f03-4f1a-9d90-927c8caa76c4)
 ## Stats
-
-
-
+This view displays the time to reach different preselected activation and deactivation treshholds as boxplots.
+![2024-06-18 15_57_45-Chanalyze - Ion Channel Kinetic Analyzer](https://github.com/christianhermann/chAnalyze/assets/89738195/7ab4970b-de18-4d7f-bbee-f4e3012cb2a9)
+* The menu button opens a menu where the displayed times can be selected.    
+* The settings button opens a menu where the axes limits and tickmarks can be changed. Font- and linesize can also be adjusted.
+![2024-06-18 15_57_58-Chanalyze - Ion Channel Kinetic Analyzer](https://github.com/christianhermann/chAnalyze/assets/89738195/c012b2ed-25b9-4ca1-9535-a1c2aa4d2388)
