@@ -5,6 +5,7 @@
     * The switch changes the import mode between adding data to an already existing series and adding a new series with data.
     * Series Name decides how the data will be labeled later or to which series the data will be added.
     * After pressing the Ok button the data can be selected through a modal file browser window. A popup will inform the user if the import was succesful or not. Do not press after selecting the data. Click anywhere outside the modal window to close it.
+    * Be sure that your data fits the [import settings](Settings#Import).
 
 * Load rData file: Opens a modal file browser where an previously written .rData file can be selected.
 
