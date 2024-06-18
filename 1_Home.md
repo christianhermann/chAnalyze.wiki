@@ -11,7 +11,7 @@
 * ### [Kinetics](Kinetics)
     * [Calculation](Kinetics#Calculation)
     * [View Kinetics](Kinetics#View)
-    * [Overlays](Plots#Ratioplots)
-    * [Stats](Plots#Single-Traces)
+    * [Overlays](Kinetics#Ratioplots)
+    * [Stats](Kinetics#Single-Traces)
   
 
